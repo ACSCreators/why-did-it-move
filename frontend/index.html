@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why Did It Move? — Solana Agent</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1>Why Did It Move?</h1>
+          <p class="subtitle">Solana Token Move Explainer · Visible Fetch Plan</p>
+        </div>
+      </div>
+      <div class="badges">
+        <span class="badge badge-live">Live Data</span>
+        <span class="badge badge-cg">Data by CoinGecko</span>
+      </div>
+    </header>
+
+    <main id="chat-messages" class="chat-messages" aria-live="polite">
+      <div class="welcome-card">
+        <h2>Ask why a Solana token pumped or dumped</h2>
+        <p>
+          Every answer shows the agent's CoinGecko fetch plan before rendering
+          price move, volume shift, Stoch RSI state, and BTC market context.
+        </p>
+        <div class="example-chips" aria-label="Example questions">
+          <button type="button" class="chip" data-question="Why did SOL move today?">
+            Why did SOL move today?
+          </button>
+          <button type="button" class="chip" data-question="Why did ANSEM dump this week?">
+            Why did ANSEM dump this week?
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <section class="composer-wrap">
+      <div class="quick-chips">
+        <button type="button" class="chip chip-sm" data-question="Why did SOL move today?">
+          SOL · today
+        </button>
+        <button type="button" class="chip chip-sm" data-question="Why did ANSEM dump this week?">
+          ANSEM · this week
+        </button>
+      </div>
+
+      <form id="chat-form" class="composer" autocomplete="off">
+        <input
+          id="question-input"
+          type="text"
+          placeholder="Ask: Why did SOL pump today? or Why did ANSEM dump this week?"
+          aria-label="Ask about a Solana token move"
+          required
+        />
+        <button id="send-btn" type="submit">Ask Agent</button>
+      </form>
+
+      <footer class="app-footer">
+        <span>Data by CoinGecko</span>
+        <span class="sep">·</span>
+        <span>Long Tail CoinGecko × Superteam Hackathon (AI Agents Track)</span>
+        <span class="sep">·</span>
+        <span>Live data · mock fallback labeled when used</span>
+      </footer>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
