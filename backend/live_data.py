@@ -3,8 +3,9 @@
 Replaces the mock fetch behind agent.fetch(). Same approach as the
 screener's engine_service.py: the CoinGecko API key is loaded from this
 project's .env (never printed or logged) and the VERBATIM production Stoch
-RSI engine (hackathon-long-tail/engine/stoch_engine.py, imported, never
-re-implemented) is pointed at the Pro host with the x-cg-pro-api-key header.
+RSI engine (vendored verbatim copy at engine/stoch_engine.py in this repo,
+imported, never re-implemented) is pointed at the Pro host with the
+x-cg-pro-api-key header.
 
 For a parsed {symbol, window} it computes, from CoinGecko market_chart data:
 - move_pct / price_from / price_to over the window (hourly series: days=2
@@ -35,7 +36,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-ENGINE_DIR = ROOT_DIR.parent / "hackathon-long-tail" / "engine"
+ENGINE_DIR = ROOT_DIR / "engine"
 if str(ENGINE_DIR) not in sys.path:
     sys.path.insert(0, str(ENGINE_DIR))
 

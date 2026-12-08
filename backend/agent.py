@@ -1,8 +1,8 @@
 """Why Did It Move? — Agent pipeline shell.
 
 Stages are kept explicitly separate. The fetch stage is live: it computes
-from CoinGecko Pro data via backend/live_data.py (verified Stoch RSI engine
-from the screener project) and falls back to the data/mock.json snapshots —
+from CoinGecko Pro data via backend/live_data.py (verified Stoch RSI engine,
+vendored verbatim in this repo's engine/) and falls back to the data/mock.json snapshots —
 marked as mock fallback — only when the live fetch fails entirely.
 """
 
