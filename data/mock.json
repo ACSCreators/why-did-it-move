@@ -1,0 +1,65 @@
+{
+  "_mock_notice": "MOCK DATA ONLY — placeholder dataset for agent shell verification. Live CoinGecko fetches and Stoch RSI computation are integrated separately.",
+  "examples": {
+    "SOL:24h": {
+      "symbol": "SOL",
+      "name": "Solana",
+      "window": "24h",
+      "move_pct": 8.42,
+      "price_from": 65.82,
+      "price_to": 71.36,
+      "volume_change_pct": 121.5,
+      "stoch_before": {
+        "k": 18.24,
+        "d": 15.61
+      },
+      "stoch_after": {
+        "k": 64.87,
+        "d": 48.92
+      },
+      "benchmark": {
+        "symbol": "BTC",
+        "move_pct": 2.31
+      },
+      "plan_steps": [
+        "Fetch SOL price history, 24h window (CoinGecko market_chart)",
+        "Fetch SOL volume, 24h (CoinGecko market_chart)",
+        "Compute Stoch RSI at window start and now",
+        "Fetch BTC price history, same window, for market context"
+      ],
+      "narrative": "SOL rose 8.42% in 24 hours on volume up 121.5%, outpacing Bitcoin's 2.31% gain over the same window, so most of the move is token-specific rather than market drift. Stoch RSI climbed from oversold (18.24) to mid-range (64.87) across the move — momentum built steadily rather than spiking at the top.",
+      "source": "Data by CoinGecko (mock)",
+      "updated_at": "2026-12-02T00:00:00Z"
+    },
+    "ANSEM:7d": {
+      "symbol": "ANSEM",
+      "name": "Ansem",
+      "window": "7d",
+      "move_pct": -59.27,
+      "price_from": 0.03979,
+      "price_to": 0.01621,
+      "volume_change_pct": 84.3,
+      "stoch_before": {
+        "k": 71.55,
+        "d": 66.20
+      },
+      "stoch_after": {
+        "k": 4.12,
+        "d": 6.85
+      },
+      "benchmark": {
+        "symbol": "BTC",
+        "move_pct": -3.84
+      },
+      "plan_steps": [
+        "Fetch ANSEM price history, 7d window (CoinGecko market_chart)",
+        "Fetch ANSEM volume, 7d (CoinGecko market_chart)",
+        "Compute Stoch RSI at window start and now",
+        "Fetch BTC price history, same window, for market context"
+      ],
+      "narrative": "ANSEM fell 59.27% over 7 days on volume up 84.3% while Bitcoin slipped only 3.84%, so this is a token-specific selloff, not a market-wide drop. Stoch RSI collapsed from 71.55 to deeply oversold at 4.12 — sellers exhausted into the low, but no reversal signal has printed yet.",
+      "source": "Data by CoinGecko (mock)",
+      "updated_at": "2026-12-02T00:00:00Z"
+    }
+  }
+}
