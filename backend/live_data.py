@@ -64,6 +64,8 @@ ROUTES = {
     "KMNO": ("contract", "solana-ecosystem", "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS"),
     "JUP": ("contract", "solana-ecosystem", "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"),
     "MET": ("contract", "solana-ecosystem", "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL"),
+    "JTO": ("contract", "solana-ecosystem", "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"),
+    "PYTH": ("contract", "solana-ecosystem", "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"),
     "MIHAO": ("contract", "solana-ecosystem", "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump"),
     "ZEC": ("contract", "solana-ecosystem", "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS"),
     "BTC": ("id", "bitcoin"),

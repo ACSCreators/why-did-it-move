@@ -20,7 +20,7 @@ MOCK_DATA_PATH = PROJECT_ROOT / "data" / "mock.json"
 log = logging.getLogger("whydiditmove_agent")
 
 # Alias (lowercase, word-boundary matched) -> canonical symbol. Covers the
-# 17-coin watchlist (the original 14 plus ZEC and the BTC/ETH majors). Longer aliases are matched
+# 19-coin watchlist (the original 14 plus ZEC, JTO, PYTH, and the BTC/ETH majors). Longer aliases are matched
 # first so e.g. "solana" wins over "sol".
 TOKEN_ALIASES: dict[str, str] = {
     "bitcoin": "BTC",
@@ -51,6 +51,10 @@ TOKEN_ALIASES: dict[str, str] = {
     "jup": "JUP",
     "meteora": "MET",
     "met": "MET",
+    "jito": "JTO",
+    "jto": "JTO",
+    "pyth network": "PYTH",
+    "pyth": "PYTH",
     "mihao": "MIHAO",
     "zcash": "ZEC",
     "zec": "ZEC",
@@ -58,7 +62,7 @@ TOKEN_ALIASES: dict[str, str] = {
 
 SUPPORTED_SYMBOLS = [
     "HYPE", "PUMP", "CARDS", "ANSEM", "CATE", "SWORDCAT", "ACS", "BP",
-    "SOL", "VIRTUAL", "KMNO", "JUP", "MET", "MIHAO", "ZEC", "BTC", "ETH",
+    "SOL", "VIRTUAL", "KMNO", "JUP", "MET", "JTO", "PYTH", "MIHAO", "ZEC", "BTC", "ETH",
 ]
 
 DEFAULT_WINDOW_BY_SYMBOL: dict[str, str] = {
@@ -100,7 +104,7 @@ def _guess_unsupported_token(q: str) -> str | None:
 def parse_question(q: str) -> dict[str, str]:
     """Parse a natural-language move question into {'symbol', 'window'}.
 
-    Supports the 17-coin watchlist including ZEC, BTC and ETH (symbols and name aliases)
+    Supports the 19-coin watchlist including ZEC, BTC and ETH (symbols and name aliases)
     and windows ('today' / '24h', 'this week' / '7d'). Unknown tokens raise
     an AgentError whose message states plainly that live data for that
     token is not available yet.
