@@ -55,7 +55,7 @@ Tokens are identified by their **Solana contract/mint addresses**, which route e
 ## What was built during the hackathon (Dec 1–15, 2026)
 
 - The FastAPI agent shell with its visible four-stage pipeline (parse → plan → fetch → explain), the plan-trace UI, and the dark-theme chat frontend.
-- Live CoinGecko Pro wiring (`backend/live_data.py`): contract-address routing for the 17-coin watchlist, window move and volume computation, BTC benchmark, and Stoch RSI before/after from the verified engine vendored verbatim in this repo's `engine/` folder (imported, never re-implemented), with per-question caching and mock fallback.
+- Live CoinGecko Pro wiring (`backend/live_data.py`): contract-address routing for the 19-coin watchlist, window move and volume computation, BTC benchmark, and Stoch RSI before/after from the verified engine vendored verbatim in this repo's `engine/` folder (imported, never re-implemented), with per-question caching and mock fallback.
 - The template-based explanation renderer, which builds the narrative strictly from the returned data fields — relative move vs. the BTC benchmark and the Stoch RSI state at both ends of the window.
 
 ## Attribution & Disclaimer
